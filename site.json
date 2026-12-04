@@ -1920,16 +1920,13 @@
     {
       "slug": "qual",
       "title": "Qual",
-      "price": 300,
-      "availability": "out",
+      "price": 600,
+      "availability": "in",
       "medium": "Acrylic on Canvas",
       "dimensions": "12 x 16 inches",
-      "source_image": "qual-primary.jpg",
+      "source_image": "qual-2024-primary.jpg",
       "gallery": [
-        "qual-54.jpg",
-        "qual-55.jpg",
-        "qual-56.png",
-        "qual-57.png"
+        "qual-2024.jpg"
       ]
     },
     {
@@ -2017,15 +2014,13 @@
     {
       "slug": "verloune",
       "title": "Verloume",
-      "price": 300,
-      "availability": "out",
+      "price": 600,
+      "availability": "in",
       "medium": "Acrylic on canvas",
       "dimensions": "12 x 16 inches",
-      "source_image": "verloune-primary.jpg",
+      "source_image": "verloume-2024-primary.jpg",
       "gallery": [
-        "verloune-74.jpg",
-        "verloune-75.jpg",
-        "verloune-76.png"
+        "verloume-2024.jpg"
       ]
     },
     {

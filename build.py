@@ -1424,10 +1424,10 @@ def validate():
           not bad_enq, f"bad: {bad_enq[:6]}")
 
     sold_pages = [v for v in art_pages.values() if "badge--out" in v]
-    sold_ok = (len(sold_pages) == 24
+    sold_ok = (len(sold_pages) == 22
                and all(wa_base in v and f"mailto:{email}" in v
                        for v in sold_pages))
-    check("24 sold works visible and enquirable", sold_ok,
+    check("22 sold works visible and enquirable", sold_ok,
           f"found {len(sold_pages)} sold pages")
 
     check("studio products section absent (list empty)",
